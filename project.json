@@ -1,0 +1,7 @@
+{
+  "name": "automation-savings-analysis-functional",
+  "title": "Automation Savings Analysis Functional",
+  "description": "Estimates time and cost saved by automated tasks.",
+  "kind": "python",
+  "index": 99
+}
